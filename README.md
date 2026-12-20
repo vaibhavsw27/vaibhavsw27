@@ -57,14 +57,6 @@ Interested in systems engineering, algorithms, and applied machine learning. I e
 
 ---
 
-## Achievements
-
-- **Google The Big Code 2026** — Round 1 Qualifier; Top 15,000 nationwide.
-- **Amazon ML Summer School** — Selected participant.
-- **LeetCode** — 340+ problems solved.
-
----
-
 ## Areas of Interest
 
 - Systems Programming & Operating Systems
