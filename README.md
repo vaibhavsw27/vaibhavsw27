@@ -8,7 +8,6 @@ I'm a **Computer Science undergraduate at IIIT Delhi** interested in systems, al
 
 GitHub: https://github.com/vaibhavsw27  
 LinkedIn: https://www.linkedin.com/in/vaibhav-samrat-waghaye  
-Codeforces: https://codeforces.com/profile/vaibhavsw27  
 LeetCode: https://leetcode.com/vaibhavsw27
 
 ---
