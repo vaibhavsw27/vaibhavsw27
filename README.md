@@ -14,10 +14,12 @@ Interested in systems engineering, algorithms, and applied machine learning. I e
 **Programming Languages**
 
 - C++ — Primary language; strong foundation in data structures, algorithms, and problem solving.
-- C — Systems programming and low-level concepts.
-- Python — Scripting, data processing, and machine learning.
-- Java — Object-oriented programming and application development.
-- SQL — Relational databases, queries, and database design.
+- Python
+- C
+- JavaScript/TypeScript
+- GoLang
+- Java 
+- SQL 
 
 **Computer Science Fundamentals**
 
